@@ -4,13 +4,7 @@
 
 A single-group task tracker for Telegram built with Python 3.12, aiogram 3, PostgreSQL, and Redis. Create tasks in your work chat, assign teammates, track deadlines, and receive two shared digests per day.
 
-## What it looks like
-
-The illustrations below are **demo mockups with fictional tasks and users**, generated from the actual message renderers and button labels. They are not screenshots of a real conversation and do not require a connection to Telegram. The sample messages are in Russian, matching the bot's current interface.
-
-| Task card | Morning digest (09:00 Moscow time) |
-| --- | --- |
-| ![Demo task card mockup](docs/previews/task-card.svg) | ![Demo morning digest mockup](docs/previews/daily-summary.svg) |
+## Features
 
 - 📝 `/task` — guided task creation: title, description, priority, assignees, deadline, and recurrence.
 - 📋 `/tasks` — active tasks with filters and sorting; `/mytasks` — tasks assigned to you.
@@ -138,13 +132,7 @@ python -m pytest -q
 python -m scripts.generate_previews --check
 ```
 
-`requirements-ci.txt` constrains runtime/development dependencies to versions tested on Python 3.12 on Linux (without hashes). CI uses these constraints, runs syntax checks, lint, unit tests, and checks whether the demo mockups are up to date on pushes and pull requests. It also validates the Compose configuration with placeholder settings. PostgreSQL integration testing and testing against the real Telegram service can be performed separately in a dedicated test environment.
-
-To regenerate the illustrations after changing the renderers:
-
-```bash
-python -m scripts.generate_previews
-```
+`requirements-ci.txt` constrains runtime/development dependencies to versions tested on Python 3.12 on Linux (without hashes). CI uses these constraints, runs syntax checks, lint, unit tests, and checks message rendering on pushes and pull requests. It also validates the Compose configuration with placeholder settings. PostgreSQL integration testing and testing against the real Telegram service can be performed separately in a dedicated test environment.
 
 ## Architecture
 
