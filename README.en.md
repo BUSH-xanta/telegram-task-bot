@@ -144,6 +144,8 @@ python -m scripts.generate_previews --check
 
 All transactions are opened at the service/worker level through `AsyncSession`. When task transitions happen concurrently, the service locks the `Task` row with `SELECT ... FOR UPDATE`; recurring operations lock the `RecurrenceSeries` row. The unique index on `(recurrence_series_id, scheduled_due_at)` additionally prevents two tasks from being created for the same recurrence period. Changes to a recurring task update the current task and the series template in one transaction. `scheduled_due_at` retains the period's original date; `due_at` may change when an individual occurrence is rescheduled.
 
+Resubmitting an already-set deadline is a no-op: it adds no duplicate history event and does not reschedule notifications. The deadline comparison uses timezone-aware instants, so equivalent values expressed in different time zones are treated as the same deadline.
+
 `ScheduledNotification` stores a logical event, while `NotificationDelivery` represents individual group or private-message delivery records. The unique `deduplication_key` prevents duplicate scheduling; `claimed_until`, `status`, `attempt_count`, and `next_attempt_at` support worker concurrency and retries. Exactly-once delivery after a Telegram network error cannot be guaranteed without idempotency in the Bot API; the worker uses persisted state and leases to minimize duplicates.
 
 All datetimes are timezone-aware. Business dates are calculated in `Europe/Moscow`; a deadline represents 23:59:59 on the specified day. PostgreSQL is the persistent source of truth; Redis stores only FSM state and short-lived locks.

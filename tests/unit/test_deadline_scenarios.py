@@ -205,6 +205,32 @@ async def test_reschedule_denied_does_not_change_deadline(frozen_clock, monkeypa
     notifications.reschedule_task.assert_not_awaited()
 
 
+@pytest.mark.asyncio
+async def test_repeated_deadline_submission_is_idempotent(frozen_clock, monkeypatch):
+    due = due_at_moscow(date(2028, 3, 1))
+    task = SimpleNamespace(id=42, due_at=due, status=TaskStatus.NEW)
+    notifications = SimpleNamespace(reschedule_task=AsyncMock())
+    service = TaskService(FakeSession, -1001, 999, None, lambda _: notifications)
+    monkeypatch.setattr(service, "_task", AsyncMock(return_value=task))
+    monkeypatch.setattr(service, "get", AsyncMock(return_value=task))
+    monkeypatch.setattr(service, "_actor", AsyncMock())
+    event = AsyncMock()
+    sync_series = AsyncMock()
+    monkeypatch.setattr(service, "_event", event)
+    monkeypatch.setattr(service, "_sync_series", sync_series)
+    monkeypatch.setattr(service.permissions, "can_reschedule", AsyncMock(return_value=True))
+
+    # The same Moscow deadline expressed as UTC is the same instant.
+    result = await service.resolve_deadline(42, 45, due.astimezone(UTC))
+
+    assert result is task
+    assert task.due_at == due
+    service._actor.assert_not_awaited()
+    event.assert_not_awaited()
+    sync_series.assert_not_awaited()
+    notifications.reschedule_task.assert_not_awaited()
+
+
 def fixture_task(task_id, day, status=TaskStatus.NEW):
     return SimpleNamespace(
         id=task_id,

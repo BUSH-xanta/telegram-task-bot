@@ -292,30 +292,34 @@ class TaskService:
             task = await self._task(session, task_id)
             if not await self.permissions.can_reschedule(task, actor_telegram_id, session):
                 raise PermissionDenied("Only the author or admin can change the deadline")
-            actor = await self._actor(session, actor_telegram_id)
-            old = task.due_at
-            task.due_at = due
-            await self._event(
-                session,
-                task.id,
-                actor.id,
-                TaskEventType.DEADLINE_CHANGED,
-                {"old": old.isoformat(), "new": due.isoformat()},
-            )
-            if task.status == TaskStatus.WAITING_AUTHOR:
-                task.status = task.previous_status or TaskStatus.NEW
-                task.previous_status = None
-                task.unable_reason = None
-                task.unable_actor_user_id = None
+            # Telegram may deliver the same update more than once. Treat an
+            # equivalent instant as a no-op so duplicate submissions do not
+            # add duplicate history or rebuild the notification schedule.
+            if task.due_at != due or task.status == TaskStatus.WAITING_AUTHOR:
+                actor = await self._actor(session, actor_telegram_id)
+                old = task.due_at
+                task.due_at = due
                 await self._event(
                     session,
                     task.id,
                     actor.id,
-                    TaskEventType.TASK_RESOLVED,
-                    {"decision": "new_deadline"},
+                    TaskEventType.DEADLINE_CHANGED,
+                    {"old": old.isoformat(), "new": due.isoformat()},
                 )
-            await self._sync_series(session, task)
-            await self._notifications(session).reschedule_task(task.id)
+                if task.status == TaskStatus.WAITING_AUTHOR:
+                    task.status = task.previous_status or TaskStatus.NEW
+                    task.previous_status = None
+                    task.unable_reason = None
+                    task.unable_actor_user_id = None
+                    await self._event(
+                        session,
+                        task.id,
+                        actor.id,
+                        TaskEventType.TASK_RESOLVED,
+                        {"decision": "new_deadline"},
+                    )
+                await self._sync_series(session, task)
+                await self._notifications(session).reschedule_task(task.id)
         return await self.get(task_id)
 
     async def replace_assignees(
