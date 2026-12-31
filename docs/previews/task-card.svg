@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="799" viewBox="0 0 660 799" role="img">
+<title>Карточка задачи · пример. Демо-макет: вымышленные данные, не скриншот Telegram.</title>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="660" height="799" rx="16" fill="#141e2d"/>
+<rect x="0" y="0" width="660" height="76" rx="16" fill="#25364b"/>
+<circle cx="40" cy="38" r="22" fill="#4385ae"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#e2edf8" text-anchor="middle">T</text>
+<text x="75" y="33" font-size="21" font-weight="700" fill="#e2edf8" text-anchor="start">Telegram Task Bot</text>
+<text x="75" y="54" font-size="14" font-weight="400" fill="#afc7dc" text-anchor="start">Карточка задачи · пример</text>
+<text x="630" y="32" font-size="13" font-weight="700" fill="#82c5ff" text-anchor="end">ДЕМО</text>
+<text x="330" y="102" font-size="13" font-weight="400" fill="#b4c6d9" text-anchor="middle">21 сентября 2026 · вымышленные данные</text>
+<rect x="28" y="119" width="604" height="367" rx="14" fill="#20354b"/>
+<text x="52" y="140" font-size="14" font-weight="700" fill="#83cfff" text-anchor="start">Task Bot</text>
+<text x="52" y="164" font-size="19" font-weight="700" fill="#e2edf8" text-anchor="start"><tspan fill="#f6a64f">●</tspan> Задача #42</text>
+<text x="52" y="205" font-size="19" font-weight="700" fill="#e2edf8" text-anchor="start">Подготовить отчёт</text>
+<text x="52" y="246" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Проверить план и согласовать с командой.</text>
+<text x="52" y="287" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Статус: <tspan fill="#d8e2eb">●</tspan> Новая</text>
+<text x="52" y="314" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Приоритет: <tspan fill="#f6a64f">●</tspan> Высокий</text>
+<text x="52" y="341" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Исполнители: @demo_worker</text>
+<text x="52" y="368" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Автор: @demo_author</text>
+<text x="52" y="395" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Создана: 18.09.2026</text>
+<text x="52" y="422" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Дедлайн: 22.09.2026, 23:59</text>
+<text x="52" y="449" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Повторение: нет</text>
+<rect x="34.0" y="486" width="592.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="330.0" y="513" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#9ad7ff">▶</tspan> Начать</text>
+<rect x="34.0" y="537" width="292.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="180.0" y="564" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#79d7a1">✓</tspan> Выполнено</text>
+<rect x="334.0" y="537" width="292.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="480.0" y="564" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#ffd278">!</tspan> Не могу выполнить</text>
+<rect x="34.0" y="588" width="292.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="180.0" y="615" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#9ad7ff">✎</tspan> Изменить</text>
+<rect x="334.0" y="588" width="292.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="480.0" y="615" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#8ec9f4">▪</tspan> Перенести</text>
+<rect x="34.0" y="639" width="292.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="180.0" y="666" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#9ad7ff">●</tspan> Сменить исполнителя</text>
+<rect x="334.0" y="639" width="292.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="480.0" y="666" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#fb909d">×</tspan> Отменить</text>
+<rect x="34.0" y="690" width="592.0" height="43" rx="8" fill="#294563" stroke="#385775"/>
+<text x="330.0" y="717" font-size="15" font-weight="600" fill="#d5ecff" text-anchor="middle"><tspan fill="#b3d4ef">▣</tspan> История</text>
+<text x="330" y="776" font-size="13" font-weight="400" fill="#adbed0" text-anchor="middle">ДЕМО-МАКЕТ · не фактический скриншот Telegram</text>
+</g>
+</svg>
