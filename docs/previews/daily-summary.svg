@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="667" viewBox="0 0 660 667" role="img">
+<title>Утренняя сводка · 09:00 МСК. Демо-макет: вымышленные данные, не скриншот Telegram.</title>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="660" height="667" rx="16" fill="#141e2d"/>
+<rect x="0" y="0" width="660" height="76" rx="16" fill="#25364b"/>
+<circle cx="40" cy="38" r="22" fill="#4385ae"/>
+<text x="40" y="45" font-size="22" font-weight="700" fill="#e2edf8" text-anchor="middle">T</text>
+<text x="75" y="33" font-size="21" font-weight="700" fill="#e2edf8" text-anchor="start">Telegram Task Bot</text>
+<text x="75" y="54" font-size="14" font-weight="400" fill="#afc7dc" text-anchor="start">Утренняя сводка · 09:00 МСК</text>
+<text x="630" y="32" font-size="13" font-weight="700" fill="#82c5ff" text-anchor="end">ДЕМО</text>
+<text x="330" y="102" font-size="13" font-weight="400" fill="#b4c6d9" text-anchor="middle">21 сентября 2026 · вымышленные данные</text>
+<rect x="28" y="119" width="604" height="490" rx="14" fill="#20354b"/>
+<text x="52" y="140" font-size="14" font-weight="700" fill="#83cfff" text-anchor="start">Task Bot</text>
+<text x="52" y="164" font-size="19" font-weight="700" fill="#e2edf8" text-anchor="start"><tspan fill="#b3d4ef">▣</tspan> Сводка задач</text>
+<text x="52" y="205" font-size="19" font-weight="700" fill="#e2edf8" text-anchor="start"><tspan fill="#fb6b79">●</tspan> Просроченные — 1</text>
+<text x="52" y="246" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">#38 Проверить остатки</text>
+<text x="52" y="273" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">@demo_worker</text>
+<text x="52" y="300" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Дедлайн: 20.09.2026</text>
+<text x="52" y="341" font-size="19" font-weight="700" fill="#e2edf8" text-anchor="start"><tspan fill="#ffd278">●</tspan> До конца сегодняшнего дня — 1</text>
+<text x="52" y="382" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">#41 Сверить список</text>
+<text x="52" y="409" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">@demo_worker</text>
+<text x="52" y="436" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Дедлайн: 21.09.2026</text>
+<text x="52" y="477" font-size="19" font-weight="700" fill="#e2edf8" text-anchor="start"><tspan fill="#8ec9f4">▪</tspan> На завтра — 1</text>
+<text x="52" y="518" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">#42 Подготовить отчёт</text>
+<text x="52" y="545" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">@demo_worker</text>
+<text x="52" y="572" font-size="17" font-weight="400" fill="#e2edf8" text-anchor="start">Дедлайн: 22.09.2026</text>
+<text x="330" y="644" font-size="13" font-weight="400" fill="#adbed0" text-anchor="middle">ДЕМО-МАКЕТ · не фактический скриншот Telegram</text>
+</g>
+</svg>
